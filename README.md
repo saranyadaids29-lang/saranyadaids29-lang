@@ -1,73 +1,193 @@
 
-# Hi 👋, I'm Saranya D
+<!-- ===================== HEADER ===================== -->
 
-### 🎓 Artificial Intelligence and Data Science Student | Aspiring Software Engineer
+<h1 align="center">Hi 👋, I'm Saranya D</h1>
 
-I'm a passionate AI & Data Science student interested in building innovative solutions using technology. I enjoy exploring Artificial Intelligence, Machine Learning, Data Analytics, Web Development and UI/UX Design.
+<h3 align="center">
+  Artificial Intelligence & Data Science Student | Aspiring Data Scientist | Software Developer
+</h3>
 
-- 🔭 Currently working on AI, Data Science and Web Development projects.
-- 🌱 Learning Machine Learning, Data Analytics and Full-Stack Development.
-- 💻 Interested in solving real-world problems through technology.
-- 🎯 Career Goal: To become a Data Scientist / Software Engineer.
-- 🤝 Open to internships, collaborations and learning opportunities.
-- 📍 Chennai, Tamil Nadu, India.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Passionate+about+Artificial+Intelligence;Exploring+Machine+Learning+%26+Data+Science;Building+Real-World+Projects;Always+Learning+and+Growing" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/saranyadaids29-lang">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/saranya-d-b7a22a386/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://saranyadaids29-lang.github.io/saranya-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 💻 Technical Skills
+## 👩‍💻 About Me
+
+I'm a second-year Artificial Intelligence and Data Science student at **Prince Dr. K. Vasudevan College of Engineering and Technology**.
+
+I am passionate about technology, problem-solving, and developing innovative solutions that address real-world challenges.
+
+My interests include Artificial Intelligence, Machine Learning, Data Science, Data Analytics, Software Development, and Web Technologies.
+
+- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
+- 💻 Programming with Python and Java.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in Data Analytics and Data Visualization.
+- 🌐 Developing responsive and interactive web applications.
+- 🚀 Building academic, personal, and real-world projects.
+- 🎯 Career Goal: Aspiring Data Scientist / Software Engineer.
+- 🤝 Interested in internships, collaborations, and professional learning opportunities.
+
+---
+
+## 🛠️ Technical Skills
 
 ### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java" />
+</p>
 
 ### Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Data Science & AI
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" />
+</p>
+
+### Data Science & Artificial Intelligence
+
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data_Analytics-008080?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EDA-4169E1?style=for-the-badge" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,sklearn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+</p>
 
 ### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,flask" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-- **AI-Based Spring Revival and Recharge Planning** – An AI-based solution for spring revival and water resource planning.
-- **Honey Chain** – A honey supply chain traceability project using QR codes and SHA-256.
-- **Customer Churn Prediction** – A machine learning project to predict customer churn.
-- **Personal Portfolio Website** – A responsive website showcasing my skills and projects.
-- **Restaurant Website** – An interactive restaurant website built using web technologies.
+### 1. AI-Based Spring Revival and Recharge Planning
+
+- AI-based approach for spring revival and water resource recharge planning.
+- Focused on supporting sustainable water resource management.
+- Developed as an innovation project.
+
+**Technologies:** Python, Flask, Machine Learning, SQLite.
+
+### 2. Honey Chain – Supply Chain Traceability
+
+- Digital solution for tracking honey throughout the supply chain.
+- QR-based product traceability.
+- SHA-256-based data integrity verification.
+
+**Technologies:** React, Node.js, Express.js, SQLite.
+
+### 3. Customer Churn Prediction
+
+- Machine Learning project to predict customer churn.
+- Data preprocessing, exploratory data analysis, and model building.
+- Helps identify customers who may discontinue a service.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit.
+
+### 4. Personal Portfolio Website
+
+- Responsive personal portfolio website.
+- Showcases technical skills, projects, and achievements.
+- Includes dark mode and interactive sections.
+
+**Technologies:** React.js, CSS, JavaScript.
+
+🔗 [View Portfolio](https://saranyadaids29-lang.github.io/saranya-portfolio/)
+
+### 5. Restaurant Website – Tasty Bites
+
+- Interactive restaurant website.
+- Food categories and responsive user interface.
+- Developed using modern web technologies.
+
+**Technologies:** React.js, CSS, JavaScript.
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saranyadaids29-lang&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=saranyadaids29-lang&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saranyadaids29-lang&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saranyadaids29-lang&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=saranyadaids29-lang&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 Achievements & Activities
+
+- 👩‍💻 Developing projects in Artificial Intelligence and Web Development.
+- 🚀 Participating in innovation and project development activities.
+- 🎖️ NCC Cadet – LCPL.
+- 📚 Continuously learning new technologies and improving technical skills.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Python Programming
+- Machine Learning Algorithms
+- Data Analysis and Visualization
+- Full-Stack Web Development
+- Generative AI and AI Technologies
+- Data Structures and Algorithms
 
 ---
 
 ## 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saranyadaids29-lang)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saranya-d-b7a22a386/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge)](https://saranyadaids29-lang.github.io/saranya-portfolio/)
+<p align="center">
+  <a href="https://github.com/saranyadaids29-lang">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/saranya-d-b7a22a386/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://saranyadaids29-lang.github.io/saranya-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-### ✨ "Learning Every Day, Building Every Day, Growing Every Day."
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" />
+</p>
 
-Thanks for visiting my GitHub profile! 😊
+<h3 align="center">
+  ✨ Learning Every Day | Building Every Day | Growing Every Day ✨
+</h3>
+
+<p align="center">
+  Thank you for visiting my GitHub profile! 😊
+</p>
